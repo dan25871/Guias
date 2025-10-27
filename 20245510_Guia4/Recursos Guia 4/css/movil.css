@@ -1,0 +1,73 @@
+/* MENU */
+nav{
+    width: 100%;
+    font-size: 1.2em;
+    overflow: hidden;
+}
+nav ul{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+nav ul li{
+    float: left;
+    margin: 0px;
+    padding: 10px 5px 0px 5px;
+    border-top: solid 2px white;
+    border-bottom: solid 2px white;
+}
+nav ul li a {
+    text-decoration: none;
+    padding: .3em .3em;
+    margin: 0em;
+    display: block;
+    color: white;
+    transition: color 1s, transform 3s;
+    background: none !important;
+}
+nav ul li a:hover{
+    color: #AAA;
+}
+/* PARTE SUPERIOR */
+#superior{
+    width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+#encabezado{
+    margin: 0px auto;
+    width: 100%;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+#superior #encabezado #logo{
+    margin: 10px 0px;
+    width: 120px;
+    height: auto;
+}
+#imgDesc{
+    overflow: hidden;
+    width: 100%;
+    background: none;
+    background-color: transparent !important;
+}
+#imgDesc img{
+    display: none;
+}
+#descripcion{
+    width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+    background: none;
+    background-color: transparent !important;
+}
+#descripcion p{
+    margin: 20px 0px 10px 0px;
+    padding: 0;
+    color: white;
+    line-height: 140%;
+    text-align: justify;
+    font-size: 0.8em;
+    box-sizing: border-box;
+    word-wrap: break-word;
+}
